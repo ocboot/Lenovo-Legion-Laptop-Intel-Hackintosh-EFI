@@ -1,0 +1,13 @@
+Command is: -gv
+Initialize driver
+IHIS Table Not Found
+Search SMI command and function number
+Start command process...
+Export EFI Variables to TXT file
+Now parsing Variable Information.
+This platform does not support the GetNetVarName function, so BiosDataInfo cannot be NULL.
+Release BIOS data information
+Release BIOS variable object.
+Fail to get Variable Information.
+Command process done.
+Release driver

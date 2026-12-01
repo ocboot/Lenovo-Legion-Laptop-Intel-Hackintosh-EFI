@@ -1,0 +1,57 @@
+{
+  "repo": "Lenovo-Legion-Laptop-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Lenovo Legion Laptop Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo Legion Laptop Intel (5 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "lenovo",
+    "legion"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Lenovo/拯救者/拯救者-14 14ISE  14IF Gaming 80N8",
+      "slug": "lenovo-14-14ise-14if-gaming-80n8-efi",
+      "title_en": "Lenovo Legion 14 14ISE 14IF Gaming 80N8",
+      "folder": "Lenovo-Legion-14-14ISE-14IF-Gaming-80N8",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/拯救者/拯救者-15 Rescuer 15ISK",
+      "slug": "lenovo-15-rescuer-15isk-efi",
+      "title_en": "Lenovo Legion 15 Rescuer 15ISK",
+      "folder": "Lenovo-Legion-15-Rescuer-15ISK",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/拯救者/R720",
+      "slug": "lenovo-r720-efi",
+      "title_en": "Lenovo Legion R720",
+      "folder": "Lenovo-Legion-R720",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/拯救者/Y7000 Y7000P Y9000K 2018 2019 Y530 Y540 Y545 Y730 Y740",
+      "slug": "lenovo-legion-y7000-y540-y740-2018-2019-efi",
+      "title_en": "Lenovo Legion Y7000 Y7000P Y9000K 2018 2019 Y530 Y540 Y545 Y730 Y740",
+      "folder": "Lenovo-Legion-Y7000-Y7000P-Y9000K-2018-2019-Y530-Y540-Y545-Y730-Y740",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/拯救者/Y9000X 2020",
+      "slug": "lenovo-y9000x-2020-efi",
+      "title_en": "Lenovo Legion Y9000X 2020",
+      "folder": "Lenovo-Legion-Y9000X-2020",
+      "version": "1.0.8"
+    }
+  ]
+}

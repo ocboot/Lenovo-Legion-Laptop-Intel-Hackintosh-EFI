@@ -1,0 +1,5 @@
+Secure Boot: DISABLED
+Intel SGX Control: DISABLED
+UEFI/Legacy Boot: UEFI Only
+CSM Support: DISABLED
+Thunderbolt(TM) Device Preboot Support: DISABLED
