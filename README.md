@@ -17,11 +17,11 @@
 
 ## Supported Models
 
-- **Lenovo Legion 14 14ISE 14IF Gaming 80N8** — [EFI Download](https://github.com/ocboot/Lenovo-Legion-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Legion-14-14ISE-14IF-Gaming-80N8-EFI.7z) · [Details](https://ocboot.com/lenovo-14-14ise-14if-gaming-80n8-efi/)
-- **Lenovo Legion 15 Rescuer 15ISK** — [EFI Download](https://github.com/ocboot/Lenovo-Legion-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Legion-15-Rescuer-15ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-15-rescuer-15isk-efi/)
-- **Lenovo Legion R720** — [EFI Download](https://github.com/ocboot/Lenovo-Legion-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Legion-R720-EFI.7z) · [Details](https://ocboot.com/lenovo-r720-efi/)
-- **Lenovo Legion Y7000 Y7000P Y9000K 2018 2019 Y530 Y540 Y545 Y730 Y740** — [EFI Download](https://github.com/ocboot/Lenovo-Legion-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Legion-Y7000-Y7000P-Y9000K-2018-2019-Y530-Y540-Y545-Y730-Y740-EFI.7z) · [Details](https://ocboot.com/lenovo-legion-y7000-y540-y740-2018-2019-efi/)
-- **Lenovo Legion Y9000X 2020** — [EFI Download](https://github.com/ocboot/Lenovo-Legion-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Legion-Y9000X-2020-EFI.7z) · [Details](https://ocboot.com/lenovo-y9000x-2020-efi/)
+- **Lenovo Legion 14 14ISE 14IF Gaming 80N8** — [EFI Download](https://github.com/ocboot/Lenovo-Legion-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Legion-14-14ISE-14IF-Gaming-80N8-EFI.7z) · [Details](https://ocboot.com/lenovo-14-14ise-14if-gaming-80n8-hackintosh-efi/)
+- **Lenovo Legion 15 Rescuer 15ISK** — [EFI Download](https://github.com/ocboot/Lenovo-Legion-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Legion-15-Rescuer-15ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-15-rescuer-15isk-hackintosh-efi/)
+- **Lenovo Legion R720** — [EFI Download](https://github.com/ocboot/Lenovo-Legion-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Legion-R720-EFI.7z) · [Details](https://ocboot.com/lenovo-r720-hackintosh-efi/)
+- **Lenovo Legion Y7000 Y7000P Y9000K 2018 2019 Y530 Y540 Y545 Y730 Y740** — [EFI Download](https://github.com/ocboot/Lenovo-Legion-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Legion-Y7000-Y7000P-Y9000K-2018-2019-Y530-Y540-Y545-Y730-Y740-EFI.7z) · [Details](https://ocboot.com/lenovo-legion-y7000-y540-y740-2018-2019-hackintosh-efi/)
+- **Lenovo Legion Y9000X 2020** — [EFI Download](https://github.com/ocboot/Lenovo-Legion-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Legion-Y9000X-2020-EFI.7z) · [Details](https://ocboot.com/lenovo-y9000x-2020-hackintosh-efi/)
 
 ## Installation Guide
 
